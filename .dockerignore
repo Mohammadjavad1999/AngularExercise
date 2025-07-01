@@ -1,0 +1,28 @@
+# Node modules and logs
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Angular build output
+dist
+out-tsc
+
+# Environment files (you might copy only selected ones manually)
+src/environments/
+
+# Git & Docker
+.git
+.gitignore
+.dockerignore
+Dockerfile
+nginx.conf
+
+# IDEs and editor junk
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS-specific
+.DS_Store
+Thumbs.db
